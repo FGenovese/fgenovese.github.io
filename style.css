@@ -184,3 +184,12 @@ ul.bullets li::marker { color: var(--accent); }
 ul.bullets.group + ul.bullets.group { margin-top: 28px; }
 ul.outputs { margin: 6px 0 4px; padding-left: 1.2em; list-style: circle; font-size: 0.92rem; color: var(--muted); }
 ul.outputs li { margin-bottom: 4px; }
+
+/* Breathing room: projects and media */
+ul.bullets.projects > li { margin-bottom: 34px; }
+ul.bullets.projects .details { margin-top: 6px; }
+ul.bullets.projects ul.outputs { margin-top: 10px; }
+ul.bullets.media > li { margin-bottom: 22px; }
+ul.bullets.cvlist > li { margin-bottom: 14px; }
+h3.pubhead { font-family: var(--serif); font-weight: 600; font-size: 1.35rem; margin: 36px 0 14px; color: var(--text); }
+#publications > h3.pubhead:first-child { margin-top: 8px; }
