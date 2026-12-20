@@ -193,3 +193,4 @@ ul.bullets.media > li { margin-bottom: 22px; }
 ul.bullets.cvlist > li { margin-bottom: 14px; }
 h3.pubhead { font-family: var(--serif); font-weight: 600; font-size: 1.35rem; margin: 36px 0 14px; color: var(--text); }
 #publications > h3.pubhead:first-child { margin-top: 8px; }
+.funder { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
