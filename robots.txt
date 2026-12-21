@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fgenovese.github.io/sitemap.xml
