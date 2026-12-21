@@ -205,3 +205,5 @@ h3.inst { font-family: var(--serif); font-weight: 600; font-size: 1.2rem; margin
 .badges a.repl { margin-left: 0; }
 a.feat { font-size: 0.82rem; white-space: nowrap; border: 1px dashed var(--accent); border-radius: 999px; padding: 0 8px; }
 a.feat:hover { background: var(--accent-soft); text-decoration: none; }
+#about a, #contact a { font-weight: 600; }
+#about .prose p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
